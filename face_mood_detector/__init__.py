@@ -23,6 +23,7 @@ Modules:
 
 from __future__ import annotations
 
+import utils.session
 from typing import TYPE_CHECKING
 
 from face_mood_detector.emotions import Emotion, EmotionResult
